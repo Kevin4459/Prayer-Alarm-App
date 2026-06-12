@@ -1,4 +1,3 @@
-# Prayer-Alarm-App
 # Prayer Alarm
 
 **Prayer Alarm** is a mobile application currently under development designed to help believers build consistent spiritual habits through their morning routine.
